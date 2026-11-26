@@ -37,7 +37,7 @@ const About = ({ isDark }) => {
       >
         <div>
           <p className="mb-10 max-w-2xl font-Ovo text-center px-4">
-            As a frontend developer with over 3 years of experience, I am
+            As a frontend developer with over 4 years of experience, I am
             passionate about crafting beautiful and responsive user interfaces
             that delight users. My expertise lies in developing web applications
             using modern frontend technologies such as React, Next.js. I have a
