@@ -9,19 +9,22 @@ export default {
     extend: {
       colors: {
         lightHover: "#fcf4ff",
-        darkHover: "#0a0a0a",
-        darkTheme: "#171717",
+        darkHover: "#1e1b29",
+        darkTheme: "#11001F",
+        darkSurface: "#19072b",
+        accent: "#b820e6",
+        accentWarm: "#da7d20",
       },
       fontFamily: {
-        Outfit: ["Outfit", "sans-serif"],
-        Ovo: ["Ovo", "serif"],
+        Outfit: ["var(--font-outfit)", "sans-serif"],
+        Ovo: ["var(--font-ovo)", "serif"],
       },
       boxShadow: {
         black: "4px 4px 0px #000",
         white: "4px 4px 0px #fff",
       },
       gridTemplateColumns: {
-        auto: "repeat(auto-fit, minmax(300px, 1fr))",
+        auto: "repeat(auto-fit, minmax(280px, 1fr))",
       },
     },
   },

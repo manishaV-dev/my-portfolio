@@ -2,27 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
-
-*{
-  font-family: outfit;
-}
-
-/* :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Outfit;
-} */
+  font-family: var(--font-outfit), sans-serif;
+}
 
+.font-Ovo {
+  font-family: var(--font-ovo), serif;
+}
 
+.font-Outfit {
+  font-family: var(--font-outfit), sans-serif;
+}
