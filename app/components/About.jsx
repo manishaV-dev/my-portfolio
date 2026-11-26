@@ -46,7 +46,7 @@ const About = ({ isDark }) => {
           transition={{ duration: 0.5, delay: 0.15 }}
           className="max-w-3xl mx-auto text-center text-gray-600 dark:text-gray-300 leading-relaxed text-sm sm:text-base mb-10"
         >
-          Frontend Developer with 4+ years of experience building scalable,
+          Frontend Developer with 5+ years of experience building scalable,
           responsive, and high-performance web applications using React.js,
           Next.js, TypeScript, and JavaScript (ES6+). I deliver end-to-end
           frontend solutions—from intuitive UI systems and interactive

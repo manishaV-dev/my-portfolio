@@ -105,7 +105,7 @@ export const profileMeta = {
 };
 
 export const heroStats = [
-  { value: "4+", label: "Years Experience" },
+  { value: "5+", label: "Years Experience" },
   { value: "-40%", label: "Load Time Reduction" },
   { value: "+60%", label: "Lighthouse Boost" },
   { value: "AI SaaS", label: "Real-Time Interfaces" },

@@ -16,7 +16,7 @@ const ovo = Ovo({
 export const metadata = {
   title: "Manisha Gupta | Frontend Developer — React, Next.js & TypeScript",
   description:
-    "Frontend Developer with 4+ years of experience building AI-powered SaaS platforms, real-time analytics dashboards, and high-performance web applications using React.js, Next.js, and TypeScript.",
+    "Frontend Developer with 5+ years of experience building AI-powered SaaS platforms, real-time analytics dashboards, and high-performance web applications using React.js, Next.js, and TypeScript.",
   keywords: [
     "Manisha Gupta",
     "Frontend Developer",

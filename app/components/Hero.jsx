@@ -30,7 +30,7 @@ const Hero = () => {
         className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gray-300 dark:border-white/20 bg-white/80 dark:bg-white/5 backdrop-blur-sm text-xs sm:text-sm text-gray-700 dark:text-gray-200"
       >
         <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-        <span>4+ Years Experience • Kolkata, West Bengal</span>
+        <span>5+ Years Experience • Kolkata, West Bengal</span>
       </motion.div>
 
       <motion.h3

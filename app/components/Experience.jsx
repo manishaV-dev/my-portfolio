@@ -35,7 +35,7 @@ const Experience = () => {
         Experience &amp; Education
       </motion.h2>
       <p className="text-center max-w-2xl mx-auto text-sm sm:text-base text-gray-600 dark:text-gray-300 mt-4 mb-12">
-        4+ years building production web applications—from AI-powered SaaS
+        5+ years building production web applications—from AI-powered SaaS
         platforms and real-time analytics dashboards to EdTech LMS systems.
       </p>
 
