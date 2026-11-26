@@ -114,9 +114,34 @@ const Experience = () => {
                 className="rounded-xl border border-gray-200/80 dark:border-white/10 bg-white/70 dark:bg-darkTheme/60 p-4 sm:p-5"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <h4 className="font-semibold text-base text-gray-900 dark:text-white">
-                    {proj.name}
-                  </h4>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h4 className="font-semibold text-base text-gray-900 dark:text-white">
+                      {proj.name}
+                    </h4>
+                    {proj.link && (
+                      <a
+                        href={proj.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-xs font-medium text-accent dark:text-fuchsia-300 hover:underline underline-offset-4"
+                      >
+                        Visit
+                        <svg
+                          className="w-3 h-3"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                          strokeWidth={2}
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            d="M14 3h7v7m0-7L10 14"
+                          />
+                        </svg>
+                      </a>
+                    )}
+                  </div>
                   <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-fuchsia-50 text-fuchsia-700 border border-fuchsia-200 dark:bg-fuchsia-950/60 dark:text-fuchsia-300 dark:border-fuchsia-800/60">
                     {proj.impact}
                   </span>

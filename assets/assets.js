@@ -210,6 +210,7 @@ export const experienceData = [
     projects: [
       {
         name: "Spectosoft (Workforce Intelligence & AI Ops)",
+        link: "https://spectosoft.com/",
         impact: "-35% Load Time",
         bullets: [
           "Architected real-time dashboard interfaces using Next.js & TypeScript, integrating WebSocket for instant notifications, live agent health summaries (active/idle telemetry), and an interactive Session Replay player with timeline scrubbing and screenshot inspection.",
@@ -220,6 +221,7 @@ export const experienceData = [
       },
       {
         name: "Interview Screener (Autonomous AI Recruitment Platform)",
+        link: "https://interviewscreener.com/",
         impact: "End-to-End Pipeline",
         bullets: [
           "Built the end-to-end hiring pipeline using React.js & Bootstrap CSS, implementing resume parsing with ATS & job-fit scoring, calendar interview scheduling, secure payment gateway integration, and AI agent interview evaluations with automated pass/fail reports.",
@@ -228,6 +230,7 @@ export const experienceData = [
       },
       {
         name: "hCalls (AI Mock Interview Practice Platform)",
+        link: "https://hcalls.com/",
         impact: "Real-Time AI Agent UI",
         bullets: [
           "Developed the web application for hCalls, creating conversational UI flows that enable candidates to conduct real-time practice sessions with an interactive AI agent, complete with automated performance feedback scorecards.",
@@ -236,6 +239,7 @@ export const experienceData = [
       },
       {
         name: "Klizo Solutions (Corporate Web & Performance Optimization)",
+        link: "https://klizos.com/",
         impact: "+60% Lighthouse",
         bullets: [
           "Developed a visually rich, heavily animated agency website using GSAP and Framer Motion; optimized the animation rendering pipeline and asset delivery, eliminating frame drops and boosting Lighthouse performance by 60%.",
@@ -368,9 +372,8 @@ export const workData = [
     fullDesc:
       "Architected real-time dashboard interfaces using Next.js and TypeScript, integrating WebSockets for instant notifications, live agent health summaries (active/idle telemetry), and an interactive Session Replay player with timeline scrubbing and screenshot inspection. Engineered Recharts productivity dashboards with RBAC policies and data virtualization to cut dense time-series load times by 35%, alongside AI Workforce Assistant and OCR threat investigation interfaces.",
     tags: ["Next.js", "TypeScript", "WebSockets", "Recharts", "Virtualization", "RBAC"],
-    bgImage: "/work-4.png",
-    accent: "from-violet-600/85 to-indigo-900/90",
-    link: "",
+    preview: "spectosoft",
+    link: "https://spectosoft.com/",
     isCaseStudy: true,
   },
   {
@@ -383,9 +386,8 @@ export const workData = [
     fullDesc:
       "Built the complete end-to-end autonomous recruitment frontend using React.js and Bootstrap CSS. Implemented resume parsing with ATS & job-fit scoring views, calendar interview scheduling, secure payment gateway checkout integration, and AI agent interview evaluation dashboards with automated pass/fail reports.",
     tags: ["React.js", "Bootstrap", "ATS Scoring", "Payment Gateway", "AI Evaluation"],
-    bgImage: "/work-2.png",
-    accent: "from-fuchsia-600/85 to-purple-900/90",
-    link: "",
+    preview: "screener",
+    link: "https://interviewscreener.com/",
     isCaseStudy: true,
   },
   {
@@ -398,14 +400,13 @@ export const workData = [
     fullDesc:
       "Developed the web application for hCalls, designing low-friction conversational UI flows that let candidates run real-time interview practice sessions with an interactive AI agent, paired with structured performance feedback scorecards and actionable insights.",
     tags: ["React.js", "Conversational UI", "AI Agent", "Feedback Scorecards"],
-    bgImage: "/work-2.png",
-    accent: "from-cyan-600/85 to-slate-900/90",
-    link: "",
+    preview: "hcalls",
+    link: "https://hcalls.com/",
     isCaseStudy: true,
   },
   {
     title: "Klizo Solutions — Motion Web & Perf",
-    category: "Web & Freelance",
+    category: "Web Apps",
     role: "Frontend Developer @ Klizo Solutions",
     metric: "+60% Lighthouse",
     shortDesc:
@@ -413,9 +414,8 @@ export const workData = [
     fullDesc:
       "Developed a visually rich, heavily animated agency website using GSAP and Framer Motion. Audited and optimized the animation rendering pipeline, GPU compositing, and asset delivery—eliminating frame drops and boosting Lighthouse performance scores by 60%.",
     tags: ["GSAP", "Framer Motion", "Next.js", "Lighthouse Optimization"],
-    bgImage: "/work-3.png",
-    accent: "from-amber-600/85 to-stone-900/90",
-    link: "",
+    preview: "klizo",
+    link: "https://klizos.com/",
     isCaseStudy: true,
   },
   {
@@ -428,8 +428,7 @@ export const workData = [
     fullDesc:
       "A responsive Learning Management System built with React, Tailwind CSS, React Router, Context API, and Clerk authentication—featuring course discovery, student enrollments, progress tracking, and instructor management.",
     tags: ["React.js", "Tailwind CSS", "Context API", "Clerk Auth"],
-    bgImage: "/work-1.png",
-    accent: "from-blue-600/85 to-slate-900/90",
+    preview: "lms",
     link: "https://learning-management-system-frontend.netlify.app/",
     isCaseStudy: false,
   },
@@ -443,8 +442,7 @@ export const workData = [
     fullDesc:
       "A data-rich analytics dashboard built with React, Tailwind CSS, and Recharts, showcasing interactive multi-series charts, KPI summaries, and structured dark/light-friendly data presentation.",
     tags: ["React.js", "Tailwind CSS", "Recharts", "Data Viz"],
-    bgImage: "/work-4.png",
-    accent: "from-emerald-600/85 to-slate-900/90",
+    preview: "analytics",
     link: "https://react-dashboard-design.netlify.app/",
     isCaseStudy: false,
   },
@@ -458,14 +456,13 @@ export const workData = [
     fullDesc:
       "A Gemini-inspired conversational AI web app built with React, Tailwind CSS, Context API, and the GenAI API, delivering prompt history, streaming-style responses, and a sleek responsive interface.",
     tags: ["React.js", "GenAI API", "Context API", "Tailwind CSS"],
-    bgImage: "/work-2.png",
-    accent: "from-indigo-600/85 to-slate-900/90",
+    preview: "gemini",
     link: "https://clone-gemini-app-api.netlify.app/",
     isCaseStudy: false,
   },
   {
     title: "Rasacode IT & Digital Agency",
-    category: "Web & Freelance",
+    category: "Web Apps",
     role: "Client / Agency Build",
     metric: "Live Site",
     shortDesc:
@@ -473,24 +470,8 @@ export const workData = [
     fullDesc:
       "Modern corporate website for Rasacode built with React and Bootstrap, presenting IT consulting, web engineering, and digital marketing services with clean responsive navigation.",
     tags: ["React.js", "Bootstrap", "Responsive Web"],
-    bgImage: "/work-3.png",
-    accent: "from-rose-600/85 to-slate-900/90",
+    preview: "rasacode",
     link: "https://rasacode.in/",
-    isCaseStudy: false,
-  },
-  {
-    title: "Insload Media Utility",
-    category: "Web & Freelance",
-    role: "Web Product",
-    metric: "Live Site",
-    shortDesc:
-      "Fast, responsive web utility for downloading Instagram photos, videos, Reels, IGTV, and profile media.",
-    fullDesc:
-      "Insload is a streamlined web utility built for fast media lookup and downloading of photos, videos, Reels, and profile assets with a mobile-first responsive UI.",
-    tags: ["Frontend UI", "REST API", "Responsive Design"],
-    bgImage: "/work-3.png",
-    accent: "from-pink-600/85 to-slate-900/90",
-    link: "https://insload.com/",
     isCaseStudy: false,
   },
   {
@@ -503,8 +484,7 @@ export const workData = [
     fullDesc:
       "A clean, fast-loading responsive educational website built with semantic HTML5, modern CSS3, and vanilla JavaScript to showcase online courses and class schedules.",
     tags: ["HTML5", "CSS3", "JavaScript", "Responsive UI"],
-    bgImage: "/work-1.png",
-    accent: "from-sky-600/85 to-slate-900/90",
+    preview: "topclasses",
     link: "https://topclasses.netlify.app/",
     isCaseStudy: false,
   },
